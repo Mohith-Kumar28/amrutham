@@ -1,0 +1,55 @@
+[
+  {
+    "_type": "category",
+    "name": "Pickles",
+    "slug": { "current": "pickles" }
+  },
+  {
+    "_type": "category",
+    "name": "Powders",
+    "slug": { "current": "powders" }
+  },
+  {
+    "_type": "category",
+    "name": "Honey",
+    "slug": { "current": "honey" }
+  },
+  {
+    "_type": "flavorProfile",
+    "name": "Spicy",
+    "slug": { "current": "spicy" }
+  },
+  {
+    "_type": "flavorProfile",
+    "name": "Sweet",
+    "slug": { "current": "sweet" }
+  },
+  {
+    "_type": "product",
+    "name": "Mango Pickle",
+    "slug": { "current": "mango-pickle" },
+    "description": "Traditional spicy mango pickle made with raw mangoes, mustard oil, and aromatic spices.",
+    "price": 299,
+    "ingredients": ["Raw Mangoes", "Mustard Oil", "Red Chili Powder", "Turmeric", "Salt"],
+    "shelfLife": "12 months",
+    "madeBy": "Grandmother Lakshmi",
+    "weight": "500g",
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "_type": "product",
+    "name": "Pure Forest Honey",
+    "slug": { "current": "forest-honey" },
+    "description": "Raw, unprocessed forest honey collected from natural beehives.",
+    "price": 499,
+    "ingredients": ["100% Pure Forest Honey"],
+    "shelfLife": "24 months",
+    "madeBy": "Village Beekeepers",
+    "weight": "500g",
+    "inStock": true,
+    "isFeatured": true
+  }
+]
+
+
